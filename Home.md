@@ -121,3 +121,53 @@ OpenClaw 只是一个 AI Agent 框架，真正提供智能能力的是后面的�
 完成认证后，继续选择后面的 **AI 模型** 即可。
 
 <img width="774" height="553" alt="Screenshot 2026-03-12 at 16 24 10" src="https://github.com/user-attachments/assets/fb41ef8d-514f-4691-8d44-db20c51c9e21" />
+
+---
+
+#### 第 8 步：选择 Channel
+
+这一步是选择 OpenClaw 通过哪个聊天渠道和你交互，比如 Telegram、Slack、Discord、WhatsApp 等。
+
+如果暂时还不想配置这些外部渠道，可以先选择 `Skip for now`。这些 Channel 后面都还能再添加，界面里也有提示：
+
+```
+You can add channels later via openclaw channels add
+```
+
+也就是说，现在可以先跳过，等 OpenClaw 跑起来之后，再慢慢接入 Telegram、Slack 之类的渠道。
+
+**操作方法：** 看到 `Skip for now` 前面出现绿色圆点后，按 **Enter** 继续。
+
+<img width="579" height="335" alt="Screenshot 2026-03-12 at 16 26 49" src="https://github.com/user-attachments/assets/796784a6-17e3-4418-9959-abd3661162ba" />
+
+---
+
+#### 第 9 步：选择 Search provider
+
+这一步是为 OpenClaw 配置**联网搜索服务**。如果希望它以后能直接帮你搜索网页资料，可以在这里选择一个搜索提供商，例如 Brave、Gemini、Grok、Kimi 或 Perplexity。
+
+如果暂时不需要联网搜索，建议先选择 `Skip for now`。后续仍可单独配置：
+
+```bash
+openclaw configure --section web
+```
+
+**操作方法：** 看到 `Skip for now` 前面出现绿色圆点后，按 **Enter** 继续。
+
+<img width="519" height="116" alt="Screenshot 2026-03-12 at 16 31 21" src="https://github.com/user-attachments/assets/04776e90-b864-4050-abba-27ff4f6f13ff" />
+
+---
+
+第 10 步：选择 Skills 依赖
+这一步是安装一些 可选的 Skill 依赖。
+可以把 Skill 理解成 OpenClaw 的技能包，每个 Skill 都对应不同的扩展能力，界面里一般也会有简要说明。
+大家可以根据自己的需求选择安装一些 Skill，或者直接 Skip for now 跳过。
+如果要安装：
+用 上下方向键移动光标
+移动到想安装的 Skill 后，按 空格键勾选
+全部选好后，按 Enter 继续
+如果只是想先完成部署、让 OpenClaw 先跑起来，直接选择 Skip for now 就可以。
+
+<img width="545" height="355" alt="Screenshot 2026-03-12 at 16 37 51" src="https://github.com/user-attachments/assets/a0d38107-90ae-4fbc-904d-be56adc63243" />
+
+---
