@@ -49,6 +49,8 @@ iwr -useb https://openclaw.ai/install.ps1 | iex
 
 <img width="570" height="370" alt="Screenshot 2026-03-12 at 15 41 23" src="https://github.com/user-attachments/assets/c52974bb-5a1b-4c10-a0c2-6bcafb89cfbf" />
 
+---
+
 #### 第 3 步：确认安全提示
 安装成功后会OpenClaw的logo将出现在终端中
 OpenClaw 会显示一段 **Security Warning（安全提示）**，屏幕底部会出现如下选项：
@@ -66,3 +68,56 @@ Yes / No
 3. 按 **Enter 键** 确认继续
 
 这样即可继续完成 OpenClaw 的初始化配置。
+
+<img width="704" height="47" alt="Screenshot 2026-03-12 at 16 04 24" src="https://github.com/user-attachments/assets/36d411a3-c036-4636-a342-1328aebd5e21" />
+
+---
+
+#### 第 5 步：选择 Onboarding 模式
+
+安装时会看到两个选项：
+
+- `QuickStart`
+- `Manual`
+
+**建议选择 `QuickStart`**，因为它更适合新手，可以先用默认配置快速完成安装；后续如果要改详细设置，再运行以下命令即可：
+
+```bash
+openclaw configure
+```
+
+**操作方法：** 看到 `QuickStart` 前面出现绿色圆点后，直接按 **Enter** 继续。
+
+<img width="499" height="50" alt="Screenshot 2026-03-12 at 16 06 39" src="https://github.com/user-attachments/assets/27a43177-92d7-4eea-9442-8eb90b1f45ff" />
+
+---
+
+#### 第 6 步：选择 AI 模型提供商
+
+OpenClaw 本身只是一个 AI Agent 框架，**并不自带大模型**，所以这一步需要选择一个 AI 模型提供商。
+
+大家可以根据自己的需求、使用习惯和账号情况自行选择。如果你已经在用 OpenAI，直接选择 `OpenAI` 即可。
+
+选好后按 **Enter** 进入下一步。
+
+---
+
+#### 第 7 步：选择认证方式
+
+OpenClaw 只是一个 AI Agent 框架，真正提供智能能力的是后面的模型服务，所以这一步需要完成认证并连接对应的模型提供商。
+
+如果选择 OpenAI，一般有两种常见方案：
+
+**方案 1：使用 OpenAI API Key**
+
+适合已经在 OpenAI Platform 上开通 API 的用户。先去 [OpenAI API Keys 页面](https://platform.openai.com/api-keys) 创建自己的密钥，再粘贴到 OpenClaw 里使用。
+
+> 💡 API key 可在组织设置里的 API keys 页面创建和管理。
+
+**方案 2：使用 ChatGPT 账号登录**
+
+如果界面支持直接跳转登录，也可以在浏览器中打开认证页面，登录自己的 ChatGPT 账号完成授权。Codex CLI、App 和 IDE 扩展都支持用 ChatGPT 账号或 API key 登录，默认情况下会自动打开浏览器完成登录流程。
+
+完成认证后，继续选择后面的 **AI 模型** 即可。
+
+<img width="774" height="553" alt="Screenshot 2026-03-12 at 16 24 10" src="https://github.com/user-attachments/assets/fb41ef8d-514f-4691-8d44-db20c51c9e21" />
