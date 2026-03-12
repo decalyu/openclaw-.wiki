@@ -158,7 +158,7 @@ openclaw configure --section web
 
 ---
 
-第 10 步：选择 Skills 依赖
+#### 第 10 步：选择 Skills 依赖
 这一步是安装一些 可选的 Skill 依赖。
 可以把 Skill 理解成 OpenClaw 的技能包，每个 Skill 都对应不同的扩展能力，界面里一般也会有简要说明。
 大家可以根据自己的需求选择安装一些 Skill，或者直接 Skip for now 跳过。
@@ -169,5 +169,57 @@ openclaw configure --section web
 如果只是想先完成部署、让 OpenClaw 先跑起来，直接选择 Skip for now 就可以。
 
 <img width="545" height="355" alt="Screenshot 2026-03-12 at 16 37 51" src="https://github.com/user-attachments/assets/a0d38107-90ae-4fbc-904d-be56adc63243" />
+
+---
+
+#### 第 11 步：是否现在配置 Skill 对应的 API Key
+
+如果前面选择了一些 Skill，安装过程中可能会继续询问是否要立即配置对应的 API Key，例如：
+
+- `GOOGLE_PLACES_API_KEY`
+- `GEMINI_API_KEY`
+- `NOTION_API_KEY`
+- `OPENAI_API_KEY`
+- `ELEVENLABS_API_KEY`
+
+这些都是某些 Skill 正常工作时需要的密钥。如果现在只是想先完成安装，这一步可以暂时**全部选择 `No`**，后面真正需要用到某个 Skill 时，再单独申请并配置对应的 Key 即可。
+
+**操作方法：** 看到每一项询问时，选择 `No`，然后按 **Enter** 继续下一步。这样不会影响 OpenClaw 先安装完成。
+
+<img width="326" height="255" alt="Screenshot 2026-03-12 at 16 42 39" src="https://github.com/user-attachments/assets/e870d63d-1e3a-45e6-89f7-93ff04caa7cf" />
+
+---
+
+#### 第 12 步：选择 Hooks
+
+这一步是选择 OpenClaw 的一些自动化小功能，建议把下面 **3 个全部选上**：
+
+| Hook | 说明 |
+|------|------|
+| `boot-md` | 启动时运行 `BOOT.md` |
+| `command-logger` | 记录命令日志 |
+| `session-memory` | 保存会话记忆 |
+
+**操作方法：**
+
+1. 用**上下方向键**移动光标
+2. 按**空格键**逐一勾选这 3 项
+3. 选好后按 **Enter** 继续
+
+<img width="696" height="104" alt="Screenshot 2026-03-12 at 16 45 34" src="https://github.com/user-attachments/assets/372437ec-09e9-4407-bdff-dd539465c98a" />
+
+---
+
+#### 第 13 步：选择启动方式
+到了这一步，就基本安装完成了。
+这一步是选择安装完成后如何进入 OpenClaw。建议选择 `Open the Web UI`，因为这样会直接打开网页界面，操作更直观，对新手更友好，也方便后续查看和管理 OpenClaw。
+
+**操作方法：**
+
+1. 用**上下方向键**移动到 `Open the Web UI`
+2. 确认前面变成**实心圆点**
+3. 按 **Enter** 继续
+
+<img width="479" height="568" alt="Screenshot 2026-03-12 at 16 49 23" src="https://github.com/user-attachments/assets/27c7b0cf-c127-4c97-9549-ed10978a238a" />
 
 ---
