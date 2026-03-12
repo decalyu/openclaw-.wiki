@@ -48,3 +48,21 @@ iwr -useb https://openclaw.ai/install.ps1 | iex
 3. 🧙 启动**配置向导**，引导你完成初始设置
 
 <img width="570" height="370" alt="Screenshot 2026-03-12 at 15 41 23" src="https://github.com/user-attachments/assets/c52974bb-5a1b-4c10-a0c2-6bcafb89cfbf" />
+
+#### 第 3 步：确认安全提示
+安装成功后会OpenClaw的logo将出现在终端中
+OpenClaw 会显示一段 **Security Warning（安全提示）**，屏幕底部会出现如下选项：
+
+```
+I understand this is personal-by-default and shared/multi-user use requires lock-down. Continue?
+
+Yes / No
+```
+
+此时需要：
+
+1. 使用**键盘方向键（↑ ↓）** 进行选择
+2. 选择 **Yes**
+3. 按 **Enter 键** 确认继续
+
+这样即可继续完成 OpenClaw 的初始化配置。
