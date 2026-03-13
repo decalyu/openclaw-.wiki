@@ -26,7 +26,7 @@ You know ChatGPT, right? OpenClaw is like a turbo-charged version of ChatGPT —
 
 ---
 
-## III. Step-by-Step Installation Guide
+## Step-by-Step Installation Guide
 
 ### Method 1: The Easiest One-Click Install (Recommended for Beginners)
 
