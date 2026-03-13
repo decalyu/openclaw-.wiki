@@ -58,7 +58,7 @@
 
 这就是后面配置 OpenClaw 时要用到的 Bot Token，**先复制保存好**。
 
-<img width="800" height="700" alt="Screenshot 2026-03-12 at 17 21 38" src="https://github.com/user-attachments/assets/e2118f00-1e13-4efd-acfd-2d0662c2a763" />
+<img width="700" height="550" alt="Screenshot 2026-03-12 at 17 21 38" src="https://github.com/user-attachments/assets/e2118f00-1e13-4efd-acfd-2d0662c2a763" />
 
 ---
 
@@ -73,6 +73,9 @@
 点击 **Start**，或者直接发一条任意消息给这个 Bot。正常情况下，Bot 会返回一个**配对码（Pairing Code）**。
 
 把这个配对码也复制保存好，后面绑定 OpenClaw 时会用到。
+
+<img width="700" height="650" alt="Screenshot 2026-03-12 at 17 25 19" src="https://github.com/user-attachments/assets/352604d2-736c-4841-b918-9089d3841164" />
+
 
 ---
 
