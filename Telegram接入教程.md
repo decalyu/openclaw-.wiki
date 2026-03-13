@@ -74,10 +74,13 @@ openclaw config
 
 <img width="679" height="386" alt="Screenshot 2026-03-12 at 17 30 06" src="https://github.com/user-attachments/assets/17608fb1-bfc5-43df-b135-dc756de893ed" />
 
+---
 
 #### 第 2 步：选择 `local`
 
 如果界面里出现环境选项，选择 `local`，意思是配置本地这台机器上的 OpenClaw。
+
+---
 
 #### 第 3 步：进入 `channels` 配置
 
@@ -85,6 +88,7 @@ openclaw config
 
 <img width="670" height="490" alt="Screenshot 2026-03-12 at 17 33 28" src="https://github.com/user-attachments/assets/c0f3e445-dd48-438b-8909-9c61d1b903ba" />
 
+---
 
 #### 第 4 步：选择配置连接
 
@@ -96,11 +100,15 @@ Configure/link
 
 <img width="522" height="65" alt="Screenshot 2026-03-12 at 17 33 52" src="https://github.com/user-attachments/assets/8cd95189-3461-4823-9144-b7ba646a9284" />
 
+---
+
 #### 第 5 步：选择 Telegram
 
 在平台列表中，选择 `Telegram`。
 
 <img width="493" height="334" alt="Screenshot 2026-03-12 at 17 34 08" src="https://github.com/user-attachments/assets/b0b9b0f0-40f9-4bf3-8506-ed79cac46c67" />
+
+---
 
 #### 第 6 步：粘贴 Bot Token
 
@@ -124,6 +132,8 @@ Configure DM access policies now? (default: pairing)
 #### 第 1 步：搜索你刚创建的 Bot
 
 回到 Telegram 搜索栏，输入刚才创建好的 Bot 用户名，找到它并进入聊天界面。
+
+---
 
 #### 第 2 步：点击 Start
 
