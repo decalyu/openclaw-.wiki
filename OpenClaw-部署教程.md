@@ -243,3 +243,116 @@ openclaw configure --section web
 
 <img width="800" height="400" alt="Screenshot 2026-03-12 at 16 59 24" src="https://github.com/user-attachments/assets/b3a326f5-1722-4bf5-b291-934cbf5deb84" />
 
+---
+
+# 🦞 OpenClaw
+
+> 常用操作指令速查表
+
+---
+
+## 🚀 启动与运行
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw gateway` | 启动网关服务（核心，必须运行） |
+| `openclaw gateway start` | 后台启动网关 |
+| `openclaw gateway stop` | 停止网关 |
+| `openclaw tui` | 启动终端 |
+| `openclaw dashboard` | 打开控制面板（可视化界面） |
+
+---
+
+## ⚙️ 配置管理
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw onboard` | 首次全局配置 |
+| `openclaw setup` | 首次配置（初始化配置文件） |
+| `openclaw configure` | 交互式配置（设置凭据、设备等） |
+| `openclaw config get` | 查看当前配置 |
+| `openclaw config set` | 设置配置项 |
+
+---
+
+## 📱 渠道管理（连接各种聊天平台）
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw channels add` | 添加渠道 |
+| `openclaw channels login` | 登录渠道（WhatsApp、Telegram 等） |
+| `openclaw channels list` | 查看已连接的渠道 |
+| `openclaw channels logout` | 退出渠道 |
+
+---
+
+## 📨 消息发送
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw message send` | 发送消息 |
+| `openclaw message broadcast` | 群发消息 |
+
+---
+
+## 📊 状态与诊断
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw status` | 查看状态（渠道健康度、最近会话） |
+| `openclaw gateway status` | 查看网关状态 |
+| `openclaw health` | 检查网关健康状态 |
+| `openclaw doctor` | 诊断问题 + 自动修复 |
+| `openclaw logs` | 查看日志 |
+
+---
+
+## 🧰 技能与插件
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw skills` | 技能管理（安装、更新、删除） |
+| `openclaw plugins` | 插件管理 |
+| `openclaw skills install <skill>` | 安装技能 |
+| `openclaw skills list` | 列出已安装技能 |
+
+---
+
+## 🧠 记忆与会话
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw sessions` | 列出历史会话 |
+| `openclaw memory` | 搜索记忆内容 |
+| `openclaw agents` | 管理独立代理 |
+
+---
+
+## 🕐 定时任务
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw cron` | 定时任务管理 |
+| `openclaw cron list` | 查看定时任务 |
+| `openclaw cron add` | 添加定时任务 |
+
+---
+
+## 🌐 浏览器与节点
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw browser` | 控制浏览器（自动化） |
+| `openclaw nodes` | 管理连接的节点（手机等） |
+| `openclaw node` | 单个节点控制 |
+
+---
+
+## 🔧 工具类
+
+| 命令 | 作用 |
+|------|------|
+| `openclaw update` | 更新 CLI |
+| `openclaw reset` | 重置配置（保留 CLI） |
+| `openclaw uninstall` | 完全卸载 |
+
