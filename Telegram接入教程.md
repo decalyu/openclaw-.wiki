@@ -62,24 +62,7 @@
 
 ---
 
-## 三、获取 Pairing Code（配对码）
-
-#### 第 3 步：搜索你刚创建的 Bot
-
-回到 Telegram 搜索栏，输入刚才创建好的 Bot 用户名，找到它并进入聊天界面。
-
-#### 第 4 步：点击 Start
-
-点击 **Start**，或者直接发一条任意消息给这个 Bot。正常情况下，Bot 会返回一个**配对码（Pairing Code）**。
-
-把这个配对码也复制保存好，后面绑定 OpenClaw 时会用到。
-
-<img width="700" height="650" alt="Screenshot 2026-03-12 at 17 25 19" src="https://github.com/user-attachments/assets/352604d2-736c-4841-b918-9089d3841164" />
-
-
----
-
-## 四、在 OpenClaw 中配置 Telegram
+## 三、在 OpenClaw 中配置 Telegram
 
 #### 第 5 步：打开终端，进入配置
 
@@ -89,6 +72,9 @@
 openclaw config
 ```
 
+<img width="679" height="386" alt="Screenshot 2026-03-12 at 17 30 06" src="https://github.com/user-attachments/assets/17608fb1-bfc5-43df-b135-dc756de893ed" />
+
+
 #### 第 6 步：选择 `local`
 
 如果界面里出现环境选项，选择 `local`，意思是配置本地这台机器上的 OpenClaw。
@@ -97,45 +83,60 @@ openclaw config
 
 在配置菜单中，找到并进入 `channels`，这里就是配置聊天渠道的地方，比如 Telegram、Discord、飞书等。
 
+<img width="670" height="490" alt="Screenshot 2026-03-12 at 17 33 28" src="https://github.com/user-attachments/assets/c0f3e445-dd48-438b-8909-9c61d1b903ba" />
+
+
 #### 第 8 步：选择配置连接
 
 选择：
 
 ```
-Configure connection
+Configure/link
 ```
+
+<img width="522" height="65" alt="Screenshot 2026-03-12 at 17 33 52" src="https://github.com/user-attachments/assets/8cd95189-3461-4823-9144-b7ba646a9284" />
 
 #### 第 9 步：选择 Telegram
 
 在平台列表中，选择 `Telegram`。
 
+<img width="493" height="334" alt="Screenshot 2026-03-12 at 17 34 08" src="https://github.com/user-attachments/assets/b0b9b0f0-40f9-4bf3-8506-ed79cac46c67" />
+
 #### 第 10 步：粘贴 Bot Token
 
 系统会要求输入 Telegram Bot Token，把刚才从 BotFather 那里拿到的 Token 粘贴进去，确认无误后继续。
 
----
+<img width="671" height="262" alt="Screenshot 2026-03-12 at 17 36 17" src="https://github.com/user-attachments/assets/433f4bae-4956-4191-9891-9654303e3681" />
 
-## 五、开启配对模式
+之后选择Finished
 
-#### 第 11 步：选择进入配对模式
+<img width="268" height="320" alt="Screenshot 2026-03-12 at 17 36 50" src="https://github.com/user-attachments/assets/d42dc54f-456b-4d8e-9651-19ba39a87658" />
 
-配置过程中，系统会询问是否启用安全策略或进入配对模式，依次选择：
+Configure DM access policies now? (default: pairing)
+选择no
 
-```
-Yes
-```
-
-然后选择：
-
-```
-Pairing
-```
-
-> 💡 只有完成配对的 Telegram Bot，才能真正和当前这台 OpenClaw 绑定，安全性更高。
+<img width="776" height="297" alt="Screenshot 2026-03-12 at 17 38 47" src="https://github.com/user-attachments/assets/d11935de-5b00-4311-8cf1-76bd38ebb576" />
 
 ---
 
-## 六、完成配对绑定
+## 四、获取 Pairing Code（配对码）
+
+#### 第 1 步：搜索你刚创建的 Bot
+
+回到 Telegram 搜索栏，输入刚才创建好的 Bot 用户名，找到它并进入聊天界面。
+
+#### 第 2 步：点击 Start
+
+点击 **Start**，或者直接发一条任意消息给这个 Bot。正常情况下，Bot 会返回一个**配对码（Pairing Code）**。
+
+把这个配对码也复制保存好，后面绑定 OpenClaw 时会用到。
+
+<img width="900" height="550" alt="Screenshot 2026-03-12 at 17 41 06" src="https://github.com/user-attachments/assets/20f8dcbe-704e-458c-b793-d2d1faed2b1f" />
+
+---
+
+
+## 五、完成配对绑定
 
 #### 第 12 步：在终端执行配对命令
 
@@ -153,9 +154,11 @@ openclaw pairing approve telegram ABCD-1234
 
 执行后看到成功提示，说明 Telegram 已经和 OpenClaw **绑定完成**。
 
+<img width="706" height="231" alt="Screenshot 2026-03-12 at 17 42 01" src="https://github.com/user-attachments/assets/01596818-b789-4465-a4c1-eb93ce3f4b0f" />
+
 ---
 
-## 七、测试是否接入成功
+## 六、测试是否接入成功
 
 #### 第 13 步：回到 Telegram 给 Bot 发消息
 
@@ -173,6 +176,7 @@ Hi
 
 如果 Bot 正常回复，就说明 **Telegram 接入已经成功生效** 🎉
 
+<img width="750" height="550" alt="Screenshot 2026-03-12 at 17 43 21" src="https://github.com/user-attachments/assets/1168f336-239b-4c9a-8748-243115c82a56" />
+
 ---
 
-*遇到问题？可以访问 [[openclaw.ai](https://openclaw.ai/)](https://openclaw.ai) 查看最新文档或社区支持。*
