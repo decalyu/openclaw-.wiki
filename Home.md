@@ -223,3 +223,23 @@ openclaw configure --section web
 <img width="479" height="568" alt="Screenshot 2026-03-12 at 16 49 23" src="https://github.com/user-attachments/assets/27c7b0cf-c127-4c97-9549-ed10978a238a" />
 
 ---
+
+## 🎉 部署完成，进入界面！
+
+到这里，OpenClaw 基本就已经**部署成功**了。
+
+按下 Enter 之后，系统会自动打开网页界面。进入后，可以先在聊天框里和它打个招呼，确认是否能够正常响应。
+
+### 第一次进入时，顺手完成一些基础设置：
+
+- 🏷️ 给你的 OpenClaw **取一个名字**
+- 😄 设置一个喜欢的 **Emoji**
+- 🗣️ 选择它的**风格或聊天语气**
+
+完成这些之后，就可以开始正式使用了。欢迎来到你的专属 AI 管家 🐾
+<img width="750" height="400" alt="Screenshot 2026-03-12 at 16 58 43" src="https://github.com/user-attachments/assets/ee8c2194-431a-4939-aa1e-3f48b6887974" />
+
+---
+
+<img width="800" height="400" alt="Screenshot 2026-03-12 at 16 59 24" src="https://github.com/user-attachments/assets/b3a326f5-1722-4bf5-b291-934cbf5deb84" />
+
